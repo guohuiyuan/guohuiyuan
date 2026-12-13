@@ -9,6 +9,8 @@ Programmers are dead. I only want to witness the end of coding.
 [![](https://img.shields.io/badge/GitHub-guohuiyuan-%231877F2?style=flat-square&logo=github)](https://github.com/guohuiyuan)
 [![](https://img.shields.io/badge/小红书-小锅饭-FF2442?style=flat-square&logo=xiaohongshu)](https://www.xiaohongshu.com/user/profile/641090d5000000002901627b)
 [![](https://img.shields.io/badge/知乎-淡定是一味药-red?style=flat-square&logo=zhihu)](https://www.zhihu.com/people/dan-ding-shi-yi-wei-yao-34)
+[![](https://img.shields.io/badge/抖音-小锅饭-FE2C55?style=flat-square&logo=douyin)](https://www.douyin.com/user/MS4wLjABAAAAAyX_KvOJfTIg4p_KpNG220_dCxmUZBNiIWkKXSgDex6EsARvh883hPZFN1SQB4Ao)
+
 
 语言
 - [x] **go** 我最喜欢的语言
